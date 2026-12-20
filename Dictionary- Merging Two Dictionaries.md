@@ -21,9 +21,9 @@ result = merge(dict1, dict2)
 print("Merged dictionary:", result)
 ```
 ## Output
-```
-Merged dictionary: {'a': 1, 'b': 3, 'c': 4}
 
-```
+<img width="1630" height="393" alt="{4D70FD3F-4599-4BC7-9E84-791BC9AE4645}" src="https://github.com/user-attachments/assets/1ac6049b-a9ee-40a1-95ee-8513f3ba0744" />
+
+
 ## Result
 Thus, the Python program to merge two dictionaries using the ** unpacking operator was successfully executed, and the output was verified.
